@@ -1,4 +1,4 @@
-# 
+# automatic Obsidian for Windows Automation | templates + search-functionality is the best Obsidian for Windows automation, featuring templates and search-functionality. Powerful,
 
 
 
